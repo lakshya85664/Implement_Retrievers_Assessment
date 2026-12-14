@@ -1,0 +1,55 @@
+{
+  "project": "Implement Retrievers Assessment",
+  "generated_at_utc": "2026-12-14T11:48:09.722637+00:00",
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "automated_tests": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "status": "passed"
+  },
+  "tasks": {
+    "task1_dense": {
+      "status": "passed",
+      "output": "reports/task1_dense_output.json"
+    },
+    "task2_sparse": {
+      "status": "passed",
+      "output": "reports/task2_sparse_output.json"
+    },
+    "task3_hybrid": {
+      "status": "passed",
+      "output": "reports/task3_hybrid_output.json"
+    },
+    "task4_metadata": {
+      "status": "passed",
+      "output": "reports/task4_metadata_output.json",
+      "filtered_documents": 2
+    },
+    "task5_benchmark": {
+      "status": "passed",
+      "output": "reports/task5_benchmark.json",
+      "strategies": {
+        "dense": {
+          "recall_at_5": 0.9166666666666666,
+          "p95_latency_ms": 1116.9597000007343,
+          "mean_latency_ms": 400.78083333325293
+        },
+        "sparse": {
+          "recall_at_5": 0.9166666666666666,
+          "p95_latency_ms": 0.529699998878641,
+          "mean_latency_ms": 0.1942416665769997
+        },
+        "hybrid": {
+          "recall_at_5": 0.9166666666666666,
+          "p95_latency_ms": 412.54160000244156,
+          "mean_latency_ms": 322.50828333326353
+        }
+      }
+    }
+  },
+  "overall_status": "completed"
+}

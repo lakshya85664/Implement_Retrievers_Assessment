@@ -1,0 +1,626 @@
+{
+  "dense": {
+    "query_count": 12,
+    "recall_at_5": 0.9166666666666666,
+    "p95_latency_ms": 1116.9597000007343,
+    "mean_latency_ms": 400.78083333325293,
+    "traces": [
+      {
+        "query_id": "Q01",
+        "query": "How does semantic vector similarity search work?",
+        "retrieved_ids": [
+          "D001",
+          "D003",
+          "D002",
+          "D007",
+          "D008"
+        ],
+        "relevant_ids": [
+          "D001",
+          "D007"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 318.26169999840204
+      },
+      {
+        "query_id": "Q02",
+        "query": "Explain BM25 term frequency and inverse document frequency.",
+        "retrieved_ids": [
+          "D002",
+          "D008",
+          "D005",
+          "D003",
+          "D001"
+        ],
+        "relevant_ids": [
+          "D002",
+          "D008"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 382.12969999949564
+      },
+      {
+        "query_id": "Q03",
+        "query": "How does reciprocal rank fusion combine search rankings?",
+        "retrieved_ids": [
+          "D009",
+          "D003",
+          "D002",
+          "D001",
+          "D008"
+        ],
+        "relevant_ids": [
+          "D003",
+          "D009"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 343.96429999833344
+      },
+      {
+        "query_id": "Q04",
+        "query": "How can retrieval results be restricted by source and tag?",
+        "retrieved_ids": [
+          "D004",
+          "D010",
+          "D012",
+          "D003",
+          "D011"
+        ],
+        "relevant_ids": [
+          "D004"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 388.1141999991087
+      },
+      {
+        "query_id": "Q05",
+        "query": "What does recall at five measure?",
+        "retrieved_ids": [
+          "D005",
+          "D006",
+          "D008",
+          "D002",
+          "D010"
+        ],
+        "relevant_ids": [
+          "D005",
+          "D010"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 366.4654000021983
+      },
+      {
+        "query_id": "Q06",
+        "query": "How is the p95 retrieval latency interpreted?",
+        "retrieved_ids": [
+          "D006",
+          "D011",
+          "D005",
+          "D012",
+          "D007"
+        ],
+        "relevant_ids": [
+          "D006"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 352.10000000006403
+      },
+      {
+        "query_id": "Q07",
+        "query": "What does the top k setting control in FAISS?",
+        "retrieved_ids": [
+          "D007",
+          "D009",
+          "D005",
+          "D008",
+          "D003"
+        ],
+        "relevant_ids": [
+          "D007",
+          "D001"
+        ],
+        "recall_at_5": 0.5,
+        "latency_ms": 308.936099998391
+      },
+      {
+        "query_id": "Q08",
+        "query": "When is BM25 useful for exact keyword matching?",
+        "retrieved_ids": [
+          "D008",
+          "D002",
+          "D003",
+          "D004",
+          "D010"
+        ],
+        "relevant_ids": [
+          "D008",
+          "D002"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 303.23130000033416
+      },
+      {
+        "query_id": "Q09",
+        "query": "What formula is used by reciprocal rank fusion?",
+        "retrieved_ids": [
+          "D009",
+          "D003",
+          "D001",
+          "D007",
+          "D002"
+        ],
+        "relevant_ids": [
+          "D009",
+          "D003"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 323.3990000007907
+      },
+      {
+        "query_id": "Q10",
+        "query": "Why should all retrievers use the same labelled query dataset?",
+        "retrieved_ids": [
+          "D010",
+          "D007",
+          "D012",
+          "D001",
+          "D002"
+        ],
+        "relevant_ids": [
+          "D010",
+          "D005"
+        ],
+        "recall_at_5": 0.5,
+        "latency_ms": 306.58410000251024
+      },
+      {
+        "query_id": "Q11",
+        "query": "How should transient retrieval failures be retried?",
+        "retrieved_ids": [
+          "D011",
+          "D012",
+          "D010",
+          "D007",
+          "D003"
+        ],
+        "relevant_ids": [
+          "D011"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 299.2244999986724
+      },
+      {
+        "query_id": "Q12",
+        "query": "Which information belongs in structured retrieval traces?",
+        "retrieved_ids": [
+          "D012",
+          "D010",
+          "D001",
+          "D002",
+          "D003"
+        ],
+        "relevant_ids": [
+          "D012"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 1116.9597000007343
+      }
+    ]
+  },
+  "sparse": {
+    "query_count": 12,
+    "recall_at_5": 0.9166666666666666,
+    "p95_latency_ms": 0.529699998878641,
+    "mean_latency_ms": 0.1942416665769997,
+    "traces": [
+      {
+        "query_id": "Q01",
+        "query": "How does semantic vector similarity search work?",
+        "retrieved_ids": [
+          "D001",
+          "D003",
+          "D007",
+          "D011",
+          "D002"
+        ],
+        "relevant_ids": [
+          "D001",
+          "D007"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.529699998878641
+      },
+      {
+        "query_id": "Q02",
+        "query": "Explain BM25 term frequency and inverse document frequency.",
+        "retrieved_ids": [
+          "D002",
+          "D008",
+          "D003",
+          "D012",
+          "D010"
+        ],
+        "relevant_ids": [
+          "D002",
+          "D008"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.20640000002458692
+      },
+      {
+        "query_id": "Q03",
+        "query": "How does reciprocal rank fusion combine search rankings?",
+        "retrieved_ids": [
+          "D003",
+          "D009",
+          "D011",
+          "D001",
+          "D002"
+        ],
+        "relevant_ids": [
+          "D003",
+          "D009"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.1609999999345746
+      },
+      {
+        "query_id": "Q04",
+        "query": "How can retrieval results be restricted by source and tag?",
+        "retrieved_ids": [
+          "D004",
+          "D005",
+          "D012",
+          "D010",
+          "D009"
+        ],
+        "relevant_ids": [
+          "D004"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.19420000171521679
+      },
+      {
+        "query_id": "Q05",
+        "query": "What does recall at five measure?",
+        "retrieved_ids": [
+          "D005",
+          "D001",
+          "D002",
+          "D003",
+          "D004"
+        ],
+        "relevant_ids": [
+          "D005",
+          "D010"
+        ],
+        "recall_at_5": 0.5,
+        "latency_ms": 0.12209999840706587
+      },
+      {
+        "query_id": "Q06",
+        "query": "How is the p95 retrieval latency interpreted?",
+        "retrieved_ids": [
+          "D006",
+          "D012",
+          "D008",
+          "D005",
+          "D011"
+        ],
+        "relevant_ids": [
+          "D006"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.16139999934239313
+      },
+      {
+        "query_id": "Q07",
+        "query": "What does the top k setting control in FAISS?",
+        "retrieved_ids": [
+          "D007",
+          "D006",
+          "D009",
+          "D005",
+          "D011"
+        ],
+        "relevant_ids": [
+          "D007",
+          "D001"
+        ],
+        "recall_at_5": 0.5,
+        "latency_ms": 0.1747999995131977
+      },
+      {
+        "query_id": "Q08",
+        "query": "When is BM25 useful for exact keyword matching?",
+        "retrieved_ids": [
+          "D008",
+          "D002",
+          "D010",
+          "D006",
+          "D005"
+        ],
+        "relevant_ids": [
+          "D008",
+          "D002"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.16839999807416461
+      },
+      {
+        "query_id": "Q09",
+        "query": "What formula is used by reciprocal rank fusion?",
+        "retrieved_ids": [
+          "D009",
+          "D003",
+          "D005",
+          "D010",
+          "D008"
+        ],
+        "relevant_ids": [
+          "D009",
+          "D003"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.15329999951063655
+      },
+      {
+        "query_id": "Q10",
+        "query": "Why should all retrievers use the same labelled query dataset?",
+        "retrieved_ids": [
+          "D010",
+          "D005",
+          "D001",
+          "D004",
+          "D012"
+        ],
+        "relevant_ids": [
+          "D010",
+          "D005"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.18650000129127875
+      },
+      {
+        "query_id": "Q11",
+        "query": "How should transient retrieval failures be retried?",
+        "retrieved_ids": [
+          "D011",
+          "D004",
+          "D010",
+          "D012",
+          "D008"
+        ],
+        "relevant_ids": [
+          "D011"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.1368000012007542
+      },
+      {
+        "query_id": "Q12",
+        "query": "Which information belongs in structured retrieval traces?",
+        "retrieved_ids": [
+          "D012",
+          "D006",
+          "D008",
+          "D011",
+          "D001"
+        ],
+        "relevant_ids": [
+          "D012"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 0.13630000103148632
+      }
+    ]
+  },
+  "hybrid": {
+    "query_count": 12,
+    "recall_at_5": 0.9166666666666666,
+    "p95_latency_ms": 412.54160000244156,
+    "mean_latency_ms": 322.50828333326353,
+    "traces": [
+      {
+        "query_id": "Q01",
+        "query": "How does semantic vector similarity search work?",
+        "retrieved_ids": [
+          "D001",
+          "D003",
+          "D007",
+          "D002",
+          "D011"
+        ],
+        "relevant_ids": [
+          "D001",
+          "D007"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 299.30749999766704
+      },
+      {
+        "query_id": "Q02",
+        "query": "Explain BM25 term frequency and inverse document frequency.",
+        "retrieved_ids": [
+          "D002",
+          "D008",
+          "D003",
+          "D005",
+          "D001"
+        ],
+        "relevant_ids": [
+          "D002",
+          "D008"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 360.8148999992409
+      },
+      {
+        "query_id": "Q03",
+        "query": "How does reciprocal rank fusion combine search rankings?",
+        "retrieved_ids": [
+          "D009",
+          "D003",
+          "D002",
+          "D001",
+          "D011"
+        ],
+        "relevant_ids": [
+          "D003",
+          "D009"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 306.5874999992957
+      },
+      {
+        "query_id": "Q04",
+        "query": "How can retrieval results be restricted by source and tag?",
+        "retrieved_ids": [
+          "D004",
+          "D010",
+          "D012",
+          "D005",
+          "D003"
+        ],
+        "relevant_ids": [
+          "D004"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 353.4940999998071
+      },
+      {
+        "query_id": "Q05",
+        "query": "What does recall at five measure?",
+        "retrieved_ids": [
+          "D005",
+          "D002",
+          "D006",
+          "D008",
+          "D001"
+        ],
+        "relevant_ids": [
+          "D005",
+          "D010"
+        ],
+        "recall_at_5": 0.5,
+        "latency_ms": 285.51169999991544
+      },
+      {
+        "query_id": "Q06",
+        "query": "How is the p95 retrieval latency interpreted?",
+        "retrieved_ids": [
+          "D006",
+          "D012",
+          "D011",
+          "D005",
+          "D008"
+        ],
+        "relevant_ids": [
+          "D006"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 306.02039999939734
+      },
+      {
+        "query_id": "Q07",
+        "query": "What does the top k setting control in FAISS?",
+        "retrieved_ids": [
+          "D007",
+          "D009",
+          "D005",
+          "D006",
+          "D003"
+        ],
+        "relevant_ids": [
+          "D007",
+          "D001"
+        ],
+        "recall_at_5": 0.5,
+        "latency_ms": 269.63310000064666
+      },
+      {
+        "query_id": "Q08",
+        "query": "When is BM25 useful for exact keyword matching?",
+        "retrieved_ids": [
+          "D008",
+          "D002",
+          "D010",
+          "D003",
+          "D004"
+        ],
+        "relevant_ids": [
+          "D008",
+          "D002"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 287.6445000001695
+      },
+      {
+        "query_id": "Q09",
+        "query": "What formula is used by reciprocal rank fusion?",
+        "retrieved_ids": [
+          "D009",
+          "D003",
+          "D001",
+          "D005",
+          "D008"
+        ],
+        "relevant_ids": [
+          "D009",
+          "D003"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 384.4829000008758
+      },
+      {
+        "query_id": "Q10",
+        "query": "Why should all retrievers use the same labelled query dataset?",
+        "retrieved_ids": [
+          "D010",
+          "D001",
+          "D012",
+          "D007",
+          "D005"
+        ],
+        "relevant_ids": [
+          "D010",
+          "D005"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 305.5531999998493
+      },
+      {
+        "query_id": "Q11",
+        "query": "How should transient retrieval failures be retried?",
+        "retrieved_ids": [
+          "D011",
+          "D012",
+          "D010",
+          "D001",
+          "D004"
+        ],
+        "relevant_ids": [
+          "D011"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 412.54160000244156
+      },
+      {
+        "query_id": "Q12",
+        "query": "Which information belongs in structured retrieval traces?",
+        "retrieved_ids": [
+          "D012",
+          "D001",
+          "D002",
+          "D008",
+          "D011"
+        ],
+        "relevant_ids": [
+          "D012"
+        ],
+        "recall_at_5": 1.0,
+        "latency_ms": 298.5079999998561
+      }
+    ]
+  }
+}

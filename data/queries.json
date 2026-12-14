@@ -1,0 +1,94 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "How does semantic vector similarity search work?",
+    "relevant_doc_ids": [
+      "D001",
+      "D007"
+    ]
+  },
+  {
+    "query_id": "Q02",
+    "query": "Explain BM25 term frequency and inverse document frequency.",
+    "relevant_doc_ids": [
+      "D002",
+      "D008"
+    ]
+  },
+  {
+    "query_id": "Q03",
+    "query": "How does reciprocal rank fusion combine search rankings?",
+    "relevant_doc_ids": [
+      "D003",
+      "D009"
+    ]
+  },
+  {
+    "query_id": "Q04",
+    "query": "How can retrieval results be restricted by source and tag?",
+    "relevant_doc_ids": [
+      "D004"
+    ]
+  },
+  {
+    "query_id": "Q05",
+    "query": "What does recall at five measure?",
+    "relevant_doc_ids": [
+      "D005",
+      "D010"
+    ]
+  },
+  {
+    "query_id": "Q06",
+    "query": "How is the p95 retrieval latency interpreted?",
+    "relevant_doc_ids": [
+      "D006"
+    ]
+  },
+  {
+    "query_id": "Q07",
+    "query": "What does the top k setting control in FAISS?",
+    "relevant_doc_ids": [
+      "D007",
+      "D001"
+    ]
+  },
+  {
+    "query_id": "Q08",
+    "query": "When is BM25 useful for exact keyword matching?",
+    "relevant_doc_ids": [
+      "D008",
+      "D002"
+    ]
+  },
+  {
+    "query_id": "Q09",
+    "query": "What formula is used by reciprocal rank fusion?",
+    "relevant_doc_ids": [
+      "D009",
+      "D003"
+    ]
+  },
+  {
+    "query_id": "Q10",
+    "query": "Why should all retrievers use the same labelled query dataset?",
+    "relevant_doc_ids": [
+      "D010",
+      "D005"
+    ]
+  },
+  {
+    "query_id": "Q11",
+    "query": "How should transient retrieval failures be retried?",
+    "relevant_doc_ids": [
+      "D011"
+    ]
+  },
+  {
+    "query_id": "Q12",
+    "query": "Which information belongs in structured retrieval traces?",
+    "relevant_doc_ids": [
+      "D012"
+    ]
+  }
+]

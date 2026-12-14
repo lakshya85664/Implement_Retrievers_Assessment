@@ -1,0 +1,40 @@
+{
+  "task": "task2_sparse",
+  "query": "How does BM25 rank documents using term frequency?",
+  "top_k": 3,
+  "hits": [
+    {
+      "doc_id": "D002",
+      "content": "Sparse retrieval uses term matching and lexical statistics. BM25 ranks documents using term frequency, inverse document frequency, and document length normalization.",
+      "metadata": {
+        "source": "retrieval_handbook.pdf",
+        "page": 2,
+        "tag": "sparse",
+        "date": "2026-01-11"
+      },
+      "score": 9.497789064237995
+    },
+    {
+      "doc_id": "D003",
+      "content": "Hybrid retrieval combines dense semantic search and sparse lexical search. Reciprocal Rank Fusion combines rankings using the reciprocal of each document rank.",
+      "metadata": {
+        "source": "retrieval_handbook.pdf",
+        "page": 3,
+        "tag": "hybrid",
+        "date": "2026-01-12"
+      },
+      "score": 3.077556394344911
+    },
+    {
+      "doc_id": "D009",
+      "content": "Reciprocal Rank Fusion uses the formula one divided by a constant plus the rank. Scores from multiple ranked lists are added to produce a fused ranking.",
+      "metadata": {
+        "source": "hybrid_retrieval.pdf",
+        "page": 1,
+        "tag": "hybrid",
+        "date": "2026-02-05"
+      },
+      "score": 1.955047914306429
+    }
+  ]
+}

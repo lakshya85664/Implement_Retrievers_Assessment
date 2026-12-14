@@ -1,0 +1,30 @@
+{
+  "task": "task4_metadata",
+  "filters": {
+    "tag": "sparse"
+  },
+  "total_documents": 12,
+  "filtered_count": 2,
+  "results": [
+    {
+      "doc_id": "D002",
+      "content": "Sparse retrieval uses term matching and lexical statistics. BM25 ranks documents using term frequency, inverse document frequency, and document length normalization.",
+      "metadata": {
+        "source": "retrieval_handbook.pdf",
+        "page": 2,
+        "tag": "sparse",
+        "date": "2026-01-11"
+      }
+    },
+    {
+      "doc_id": "D008",
+      "content": "BM25 is a lexical ranking method. It is useful when exact terms, identifiers, and keyword matches are important for retrieval.",
+      "metadata": {
+        "source": "sparse_retrieval.pdf",
+        "page": 1,
+        "tag": "sparse",
+        "date": "2026-02-04"
+      }
+    }
+  ]
+}
